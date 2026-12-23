@@ -1,0 +1,7 @@
+Nonzero displacement classes checked: 10730
+Worst normalized excess at (73, 0)
+Tail allowance, lower millionths: 338923
+Compact excess, upper millionths: 270952
+Endpoint cost, upper millionths: 3193061
+Charge cost at 14.7, lower millionths: 412939
+PASS: delta_+ and delta_- >= 0.41 + 0.48 (U - 14.7).
